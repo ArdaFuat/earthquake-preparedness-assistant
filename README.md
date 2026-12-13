@@ -33,14 +33,16 @@ It offers two features:
 ## Project structure
 
 ```
-app/streamlit_app.py          Streamlit UI (4 tabs)
+app/streamlit_app.py          Streamlit UI (5 tabs, Turkish / English)
+app/i18n.py                   interface texts in both languages
+app/how_it_works.py           'How it works' tab: step-by-step tour of one question
 prep/
   config.py                   paths, model names, thresholds
   ingest.py                   PDF -> pages -> fixed / section chunks
   retrieval.py                Chroma index, dense, BM25, RRF hybrid, reranker, parent context
   db.py                       SQLite schema, USGS catalogue import, household queries
   usgs.py                     live USGS API client (cache, retries)
-  translate.py                Turkish -> English (Helsinki-NLP/opus-mt-tr-en)
+  translate.py                tr->en questions (opus-mt-tr-en), en->tr answers (opus-mt-tc-big-en-tr) + reviewed checklist phrases
   llm.py                      model loading (4-bit / bf16 + LoRA), generation
   prompts.py                  rewriting prompt, v1 / v2 answer prompts
   pipeline.py                 ask() and checklist() end-to-end
@@ -124,13 +126,15 @@ Results are written to `experiments/results/*.csv`, with per-question details in
 2. Click **Generate my preparedness plan** (about 1 minute).
    - Show the missing items with quantities, the expired items, and the page-cited actions produced by the fine-tuned model.
    - Further down: earthquake history (SQLite) and the live USGS map.
-3. Open **Ask the guide**:
+3. Switch **Dil / Language** to Türkçe or English: the whole interface, the answers and the plan change language.
+4. Open **Ask the guide**:
    - *"What should I do during an earthquake if I am in bed?"* Open "Retrieval: before vs after reranking" to show how the reranker moves the relevant chunk up.
    - *"Elektrik kesintisinde mum kullanmalı mıyım?"* Open "Translation + query rewriting" to show the Turkish question translated and rewritten.
    - *"Have there been strong earthquakes near us?"* (select "Student flat (Kahramanmaras)"). The answer cites `[DB]` (M7.8, 2023-02-06) and `[USGS]`.
    - *"What is the capital of France?"* The corrective filter refuses it.
-4. Switch the sidebar toggles off (rewriting, reranking, prompt v1) and ask the same question again. This shows each technique's effect.
-5. Open **Evaluation**: fine-tuning comparison, loss curve, the five experiment tables, and the findings.
+5. Open **How it works** to see the journey of the last question, step by step.
+6. Switch the sidebar toggles off (rewriting, reranking, prompt v1) and ask the same question again. This shows each technique's effect.
+7. Open **Evaluation**: fine-tuning comparison, loss curve, the five experiment tables, and the findings.
 
 ## Key results
 
@@ -148,7 +152,7 @@ See `experiments/results/FINDINGS.md` and the technical report for the full anal
 ## Responsible AI and data notes
 
 - **Household data:** all households are synthetic. No personal data is collected or stored, and the app runs fully locally.
-- **Answer language:** answers are always in English. In our tests the 3B model's Turkish output contained unsafe advice that contradicted the guide ("go outside" during shaking). Turkish questions are still understood.
+- **Answer language:** the interface can be switched between Turkish and English. The model always writes the grounded answer in English. In our tests the 3B model's own Turkish output contained unsafe advice that contradicted the guide ("go outside" during shaking). A Turkish answer is therefore a machine translation of the English answer (`Helsinki-NLP/opus-mt-tc-big-en-tr`), and the citation tags are kept. The English original is one click away. Checklist items, reasons and actions come from a fixed vocabulary, so they use reviewed Turkish wording instead of machine translation.
 - **Expired items:** the database computes them exactly, not the model.
 - **Refusals:** questions without relevant guide content are refused.
 - **Scope:** the assistant gives general preparedness guidance from FEMA. It does not replace AFAD or local authorities.

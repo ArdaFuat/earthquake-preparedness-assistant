@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from . import db, llm, prompts, usgs
 from .config import DEFAULT_STRATEGY, RELEVANCE_MIN, ROOT
 from .retrieval import get_retriever
-from .translate import is_turkish, to_english
+from .translate import is_turkish, to_english, translate_answer, translate_checklist
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from generate_ft_data import SYSTEM_PROMPT as CHECKLIST_SYSTEM  # noqa: E402  (same prompt as in training)
@@ -92,7 +92,10 @@ def _api_facts(con, province: str) -> tuple[str, dict]:
             f"last {live['days']} days. Most recent: {qs}."), live
 
 
-def ask(question: str, household_id: int | None = None, cfg: AskConfig | None = None) -> dict:
+def ask(question: str, household_id: int | None = None, cfg: AskConfig | None = None,
+        language: str = "English") -> dict:
+    """language: "English" or "Turkish" – the language the user reads. The model always writes the grounded
+    answer in English; a Turkish answer is a machine translation of it (see translate.py)."""
     cfg = cfg or AskConfig()
     t0, out = time.time(), {"question": question, "config": vars(cfg)}
 
@@ -131,8 +134,13 @@ def ask(question: str, household_id: int | None = None, cfg: AskConfig | None = 
         msgs = prompts.answer_messages(cfg.prompt, question, prompts.context_block(blocks, db_text, api_text),
                                        ANSWER_LANGUAGE)
         answer, gen_s = llm.chat(msgs, max_new_tokens=350, repetition_penalty=1.05, model_name="answer")
-    out.update(answer=answer, timing={**res["timing"], "rewrite_s": rw.get("seconds", 0), "generate_s": round(gen_s, 2),
-                                      "total_s": round(time.time() - t0, 2)})
+    t_tr = time.time()
+    answer_en = answer
+    if language == "Turkish":
+        answer = REFUSAL["Turkish"] if answer == REFUSAL["English"] else translate_answer(answer)
+    out.update(answer=answer, answer_en=answer_en, language=language,
+               timing={**res["timing"], "rewrite_s": rw.get("seconds", 0), "generate_s": round(gen_s, 2),
+                       "translate_s": round(time.time() - t_tr, 2), "total_s": round(time.time() - t0, 2)})
     return out
 
 
@@ -146,7 +154,7 @@ CHECKLIST_QUERIES = [
 ]
 
 
-def checklist(household_id: int) -> dict:
+def checklist(household_id: int, language: str = "English") -> dict:
     """Fine-tuned model output + SQL-computed expired items + RAG passages + live API."""
     t0 = time.time()
     con = db.connect()
@@ -182,7 +190,8 @@ def checklist(household_id: int) -> dict:
     lat, lon = con.execute("SELECT lat, lon FROM provinces WHERE name=?", (profile["province"],)).fetchone()
     out = {"profile": profile, "inventory": inventory, "expired_sql": expired, "excerpts": excerpts,
            "history": db.quake_history(con, profile["province"]), "live": usgs.recent_quakes(lat, lon),
-           "result": result, "raw": raw, "used_adapter": llm.has_adapter(),
+           "result": result, "raw": raw,
+           "result_display": translate_checklist(result) if result is not None and language == "Turkish" else result, "used_adapter": llm.has_adapter(),
            "timing": {"generate_s": round(gen_s, 2), "total_s": round(time.time() - t0, 2)}}
     con.close()
     return out

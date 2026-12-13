@@ -51,7 +51,7 @@ def fig_architecture(path: Path) -> None:
     box(48, 33, 20, 10, "Context construction\nparent-document chunks\n+ [DB] + [USGS] facts", proc)
     box(73, 46, 22, 10, "Qwen2.5-1.5B + our\nQLoRA adapter\n-> JSON checklist", gen, bold=True)
     box(73, 26, 22, 10, "Prompt v2 (grounded)\nQwen2.5-3B (4-bit)\n-> cited answer", gen, bold=True)
-    box(73, 4, 22, 10, "Streamlit UI\nplan / ask / data /\nevaluation tabs", ui)
+    box(73, 4, 22, 10, "Streamlit UI (TR / EN)\nplan / ask / how it works\n/ data / evaluation", ui)
     arrow(18, 51, 23, 51)                 # PDF -> index
     ax.plot([43, 45.5, 45.5], [48, 48, 12], color="#555", lw=1.1)   # index -> hybrid, routed in the gap
     arrow(45.5, 12, 48, 12)
@@ -191,8 +191,8 @@ T([
     ["Reranker", "BAAI/bge-reranker-base", "Cross-encoder; scores (query, chunk) pairs jointly"],
     ["Fine-tuned generator", "Qwen2.5-1.5B-Instruct + QLoRA", "Fits training on 8 GB; good JSON following"],
     ["Answer / rewrite model", "Qwen2.5-3B-Instruct (4-bit NF4)", "1.5B was too weak for free QA (Section 8)"],
-    ["Translator", "Helsinki-NLP/opus-mt-tr-en", "Fixes Turkish mistranslations by the LLM (Section 7)"],
-    ["UI", "Streamlit", "4 tabs: plan, ask, data sources, evaluation"],
+    ["Translators", "opus-mt-tr-en, opus-mt-tc-big-en-tr", "Turkish questions in, Turkish answers out (Section 9)"],
+    ["UI", "Streamlit", "Turkish / English; 5 tabs: plan, ask, how it works, data sources, evaluation"],
 ], ["Component", "Model / tool", "Reason"], [3.2, 4.8, 8.5])
 
 H("4. Chunking, embeddings and retrieval")
@@ -348,9 +348,12 @@ B("Run 2: an empty rewrite made the reranker score every chunk as relevant and t
   "put database and API facts first, one fact per line, with an explicit instruction to use them.")
 P("Further design decisions: the 1.5B model copied context and cited wrong pages in free QA, so a 3B model "
   "answers questions while the fine-tuned 1.5B model handles the task it was trained for. The 3B model's Turkish "
-  "answers once said to go outside during shaking – the opposite of the guide – so answers are always written in "
-  "English while Turkish questions are understood.")
-P("Limitations: synthetic households; English-only answers; a single source document (FEMA, US-oriented, "
+  "answers once said to go outside during shaking – the opposite of the guide. The model therefore always writes "
+  "the grounded answer in English; when the user selects Turkish, a dedicated MT model (opus-mt-tc-big-en-tr) "
+  "translates it line by line with the citation tags kept, which preserves negations such as “do not run "
+  "outside”. Checklist texts come from the fine-tuning templates, so they use a reviewed Turkish phrase table "
+  "(100% coverage on the 100 test/validation targets) instead of MT.")
+P("Limitations: synthetic households; Turkish answers are machine-translated (occasional literal wording); a single source document (FEMA, US-oriented, "
   "not AFAD); keyword-based answer metrics instead of human or LLM-judge scoring; 26 questions; checklist "
   "generation takes about 50–80 s on a laptop GPU.")
 P("Responsible AI and privacy: no real personal data is used; everything runs locally; every answer carries "

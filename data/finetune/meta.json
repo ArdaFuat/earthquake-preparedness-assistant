@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "reference_date": "2026-12-01",
+  "source": "FEMA P-2064 Are You Ready? (2021), printed page numbers",
+  "sizes": {
+    "train": 400,
+    "val": 50,
+    "test": 50
+  },
+  "note": "Household profiles and inventories are synthetic. Targets are rule-based."
+}

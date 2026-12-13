@@ -1,0 +1,3 @@
+config,n,gold_page_in_context,keyword_recall,has_citation,cited_bullets,citation_page_precision,refusal_correct,uses_db,uses_api,words,latency_s
+v1_basic (full retrieval),26,1.0,0.736,0.0,0.0,,1.0,0.0,0.0,65.346,11.557
+v2_grounded (full retrieval),26,1.0,0.875,0.923,1.0,0.671,1.0,1.0,1.0,53.538,8.96

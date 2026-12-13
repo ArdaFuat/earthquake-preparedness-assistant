@@ -1,0 +1,3 @@
+config,n,gold_page_in_context,keyword_recall,has_citation,cited_bullets,citation_page_precision,refusal_correct,uses_db,uses_api,words,latency_s
+"baseline RAG (dense, no rewrite/rerank/filter) + v2",26,0.87,0.889,0.962,0.962,0.761,0.962,1.0,1.0,46.692,5.297
+final system (all techniques) + v2,26,1.0,0.875,0.923,1.0,0.671,1.0,1.0,1.0,53.538,7.82

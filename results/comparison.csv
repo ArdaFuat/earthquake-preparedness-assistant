@@ -1,0 +1,11 @@
+,base,fine-tuned,delta
+valid_json,0.66,1.0,0.33999999999999997
+schema_ok,0.6,1.0,0.4
+missing_p,0.1185,0.7472,0.6287
+missing_r,0.0399,0.889,0.8491
+missing_f1,0.053,0.8018,0.7487999999999999
+expired_f1,0.1828,0.4737,0.29090000000000005
+citation_in_context,0.6,1.0,0.4
+citation_correct,0.09,0.996,0.906
+pct_abs_err,48.86,10.36,-38.5
+latency_s,12.05,15.9011,3.851099999999999

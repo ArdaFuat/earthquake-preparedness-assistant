@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+outputs/checkpoints/
+outputs/smoke-lora/
+results/smoke/
+data/raw/pip_log.txt
+scripts/__pycache__/
+data/chroma/

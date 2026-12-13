@@ -1,0 +1,12 @@
+{
+  "valid_json": 1.0,
+  "schema_ok": 1.0,
+  "missing_p": 0.7472,
+  "missing_r": 0.889,
+  "missing_f1": 0.8018,
+  "expired_f1": 0.4737,
+  "citation_in_context": 1.0,
+  "citation_correct": 0.996,
+  "pct_abs_err": 10.36,
+  "latency_s": 15.9011
+}

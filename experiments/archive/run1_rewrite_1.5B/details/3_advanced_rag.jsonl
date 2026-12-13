@@ -1,0 +1,115 @@
+{"config": "A dense only (baseline)", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 0.5, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "A dense only (baseline)", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "A dense only (baseline)", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "A dense only (baseline)", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.011}
+{"config": "A dense only (baseline)", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.125, "latency_s": 0.01}
+{"config": "A dense only (baseline)", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.012}
+{"config": "A dense only (baseline)", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.14285714285714285, "latency_s": 0.012}
+{"config": "A dense only (baseline)", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "B + hybrid BM25", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.012}
+{"config": "B + hybrid BM25", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.013}
+{"config": "B + hybrid BM25", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "B + hybrid BM25", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "B + hybrid BM25", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.012}
+{"config": "B + hybrid BM25", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.013}
+{"config": "B + hybrid BM25", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.01}
+{"config": "B + hybrid BM25", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.01}
+{"config": "B + hybrid BM25", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.125, "latency_s": 0.011}
+{"config": "B + hybrid BM25", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.01}
+{"config": "B + hybrid BM25", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.01}
+{"config": "B + hybrid BM25", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.125, "latency_s": 0.012}
+{"config": "C + query rewriting", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "C + query rewriting", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.038}
+{"config": "C + query rewriting", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.04}
+{"config": "C + query rewriting", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.039}
+{"config": "C + query rewriting", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.04}
+{"config": "C + query rewriting", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "latency_s": 0.04}
+{"config": "C + query rewriting", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "C + query rewriting", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.03}
+{"config": "C + query rewriting", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "C + query rewriting", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "C + query rewriting", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "C + query rewriting", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.04}
+{"config": "C + query rewriting", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.043}
+{"config": "C + query rewriting", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.033}
+{"config": "C + query rewriting", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "C + query rewriting", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "C + query rewriting", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.04}
+{"config": "C + query rewriting", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "latency_s": 0.042}
+{"config": "C + query rewriting", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.042}
+{"config": "C + query rewriting", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "C + query rewriting", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.14285714285714285, "latency_s": 0.043}
+{"config": "C + query rewriting", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.14285714285714285, "latency_s": 0.041}
+{"config": "C + query rewriting", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 0.5, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.042}
+{"config": "D + rewriting + hybrid", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.048}
+{"config": "D + rewriting + hybrid", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "D + rewriting + hybrid", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.041}
+{"config": "D + rewriting + hybrid", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "D + rewriting + hybrid", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.041}
+{"config": "D + rewriting + hybrid", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.035}
+{"config": "D + rewriting + hybrid", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.042}
+{"config": "D + rewriting + hybrid", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "D + rewriting + hybrid", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.042}
+{"config": "D + rewriting + hybrid", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.042}
+{"config": "D + rewriting + hybrid", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "latency_s": 0.031}
+{"config": "D + rewriting + hybrid", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.045}
+{"config": "D + rewriting + hybrid", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.045}
+{"config": "D + rewriting + hybrid", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.045}
+{"config": "D + rewriting + hybrid", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.044}
+{"config": "D + rewriting + hybrid", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "latency_s": 0.043}
+{"config": "D + rewriting + hybrid", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.057}
+{"config": "D + rewriting + hybrid", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.14285714285714285, "latency_s": 0.045}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.186}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.182}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.127}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.135}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.14}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "latency_s": 0.13}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.136}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.123}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.126}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.142}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.127}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.113}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "latency_s": 0.137}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "latency_s": 0.124}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.134}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.118}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.146}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "latency_s": 0.127}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.127}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "latency_s": 0.14}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "latency_s": 0.114}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "latency_s": 0.144}
+{"config": "E + rewriting + hybrid + rerank (final)", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "latency_s": 0.136}

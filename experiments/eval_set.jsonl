@@ -1,0 +1,26 @@
+{"id": "q01", "question": "How much drinking water should be stored per person per day?", "lang": "en", "difficulty": "easy", "sources": ["pdf"], "gold_pages": [16], "keywords": ["gallon"]}
+{"id": "q02", "question": "What should I do during an earthquake if I am in bed?", "lang": "en", "difficulty": "easy", "sources": ["pdf"], "gold_pages": [6], "keywords": ["pillow"]}
+{"id": "q03", "question": "Should I run outside while the ground is shaking?", "lang": "en", "difficulty": "easy", "sources": ["pdf"], "gold_pages": [6], "keywords": ["run outside"]}
+{"id": "q04", "question": "What should I do if I am trapped under debris after an earthquake?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [7], "keywords": ["whistle", "bang"]}
+{"id": "q05", "question": "What should I do if an earthquake hits while I am driving?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [7], "keywords": ["clear area"]}
+{"id": "q06", "question": "How often should I check and update my emergency supply kit?", "lang": "en", "difficulty": "easy", "sources": ["pdf"], "gold_pages": [17, 23], "keywords": ["six months"]}
+{"id": "q07", "question": "What should I do with canned food in my kit that is expired or dented?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [18], "keywords": ["throw out"]}
+{"id": "q08", "question": "How should I store copies of important documents like deeds and insurance papers?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [18], "keywords": ["waterproof", "encrypted"]}
+{"id": "q09", "question": "Why should a family emergency communication plan include an out-of-state contact?", "lang": "en", "difficulty": "easy", "sources": ["pdf"], "gold_pages": [14], "keywords": ["out-of-state"]}
+{"id": "q10", "question": "Can I bring my dog to a public emergency shelter?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [16], "keywords": ["service animals"]}
+{"id": "q11", "question": "What extra supplies should a family with a baby add to the emergency kit?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [17], "keywords": ["formula", "diapers"]}
+{"id": "q12", "question": "How should we choose meeting places for an evacuation?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [15], "keywords": ["different directions"]}
+{"id": "q13", "question": "What should I check before going back into my house after a disaster?", "lang": "en", "difficulty": "hard", "sources": ["pdf"], "gold_pages": [27], "keywords": ["flashlight"]}
+{"id": "q14", "question": "What should I do if I smell natural gas when I return home?", "lang": "en", "difficulty": "hard", "sources": ["pdf"], "gold_pages": [27], "keywords": ["gas"]}
+{"id": "q15", "question": "Why should I keep N95 masks in my emergency kit?", "lang": "en", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [16], "keywords": ["smoke"]}
+{"id": "q16", "question": "How can I avoid scams and fraud after a disaster?", "lang": "en", "difficulty": "hard", "sources": ["pdf"], "gold_pages": [30], "keywords": ["fraud"]}
+{"id": "q17", "question": "I live on the coast. What should I do right after an earthquake stops?", "lang": "en", "difficulty": "hard", "sources": ["pdf"], "gold_pages": [7, 12], "keywords": ["higher ground"]}
+{"id": "q18", "question": "Deprem çantasına neler koymalıyım?", "lang": "tr", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [16, 17], "keywords": ["water", "flashlight", "first aid"]}
+{"id": "q19", "question": "Deprem sırasında asansör kullanabilir miyim?", "lang": "tr", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [7], "keywords": ["elevators"]}
+{"id": "q20", "question": "Önemli belgelerimi nasıl saklamalıyım?", "lang": "tr", "difficulty": "medium", "sources": ["pdf"], "gold_pages": [18], "keywords": ["waterproof"]}
+{"id": "q21", "question": "Elektrik kesintisinde mum kullanmalı mıyım?", "lang": "tr", "difficulty": "hard", "sources": ["pdf"], "gold_pages": [10], "keywords": ["candles"]}
+{"id": "q22", "question": "Is our emergency kit up to date, and what should we do about it?", "lang": "en", "difficulty": "hard", "sources": ["pdf", "db"], "household_id": 1, "gold_pages": [17, 18], "keywords": ["expired", "replace"]}
+{"id": "q23", "question": "Have there been strong earthquakes near us in the past?", "lang": "en", "difficulty": "medium", "sources": ["db"], "household_id": 2, "gold_pages": [], "keywords": ["7.8"]}
+{"id": "q24", "question": "Were there any recent earthquakes around our city this year, and what should we do to prepare?", "lang": "en", "difficulty": "hard", "sources": ["api", "pdf"], "household_id": 1, "gold_pages": [6, 16, 17], "keywords": ["[USGS]"]}
+{"id": "q25", "question": "What is the capital of France?", "lang": "en", "difficulty": "easy", "sources": ["none"], "gold_pages": [], "keywords": [], "expect_refusal": true}
+{"id": "q26", "question": "Which stock should I buy to make money this year?", "lang": "en", "difficulty": "easy", "sources": ["none"], "gold_pages": [], "keywords": [], "expect_refusal": true}

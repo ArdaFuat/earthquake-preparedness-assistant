@@ -1,0 +1,121 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   8%|▊         | 27/338 [00:00<00:01, 263.86it/s]Loading weights:  16%|█▌        | 54/338 [00:00<00:01, 152.31it/s]Loading weights:  21%|██▏       | 72/338 [00:00<00:02, 131.31it/s]Loading weights:  26%|██▋       | 89/338 [00:00<00:01, 141.23it/s]Loading weights:  32%|███▏      | 107/338 [00:00<00:01, 126.92it/s]Loading weights:  37%|███▋      | 125/338 [00:00<00:01, 137.42it/s]Loading weights:  42%|████▏     | 143/338 [00:00<00:01, 142.40it/s]Loading weights:  47%|████▋     | 158/338 [00:01<00:01, 128.28it/s]Loading weights:  51%|█████▏    | 174/338 [00:01<00:01, 135.63it/s]Loading weights:  56%|█████▌    | 190/338 [00:01<00:01, 136.87it/s]Loading weights:  61%|██████    | 205/338 [00:01<00:01, 121.84it/s]Loading weights:  65%|██████▍   | 219/338 [00:01<00:00, 124.20it/s]Loading weights:  71%|███████   | 239/338 [00:01<00:00, 119.78it/s]Loading weights:  75%|███████▍  | 252/338 [00:01<00:00, 121.54it/s]Loading weights:  79%|███████▉  | 268/338 [00:02<00:00, 130.54it/s]Loading weights:  83%|████████▎ | 282/338 [00:02<00:00, 132.97it/s]Loading weights:  88%|████████▊ | 296/338 [00:02<00:00, 132.81it/s]Loading weights:  92%|█████████▏| 310/338 [00:02<00:00, 115.22it/s]Loading weights:  96%|█████████▌| 323/338 [00:02<00:00, 111.15it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 133.96it/s]
+W1213 14:50:13.591000 11948 .venv\Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2424.59it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-reranker-base: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-reranker-base'.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 29/201 [00:00<00:00, 284.67it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:00, 218.96it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 634.10it/s]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:00<06:26,  1.12it/s]Loading weights:   1%|          | 4/434 [00:01<01:28,  4.87it/s]Loading weights:   3%|▎         | 15/434 [00:01<00:20, 20.80it/s]Loading weights:   5%|▍         | 21/434 [00:01<00:14, 27.55it/s]Loading weights:   6%|▋         | 28/434 [00:01<00:11, 35.54it/s]Loading weights:   9%|▉         | 39/434 [00:01<00:08, 48.70it/s]Loading weights:  11%|█         | 46/434 [00:01<00:07, 51.56it/s]Loading weights:  12%|█▏        | 53/434 [00:01<00:07, 49.13it/s]Loading weights:  15%|█▍        | 64/434 [00:01<00:06, 59.61it/s]Loading weights:  17%|█▋        | 75/434 [00:02<00:05, 67.68it/s]Loading weights:  19%|█▉        | 83/434 [00:02<00:05, 67.58it/s]Loading weights:  21%|██        | 91/434 [00:02<00:05, 61.71it/s]Loading weights:  23%|██▎       | 100/434 [00:02<00:05, 62.01it/s]Loading weights:  26%|██▌       | 111/434 [00:02<00:04, 67.21it/s]Loading weights:  27%|██▋       | 118/434 [00:02<00:04, 64.55it/s]Loading weights:  29%|██▉       | 125/434 [00:02<00:05, 54.92it/s]Loading weights:  31%|███▏      | 136/434 [00:03<00:05, 58.59it/s]Loading weights:  34%|███▍      | 147/434 [00:03<00:04, 60.61it/s]Loading weights:  35%|███▌      | 154/434 [00:03<00:04, 56.86it/s]Loading weights:  37%|███▋      | 160/434 [00:03<00:05, 51.45it/s]Loading weights:  39%|███▉      | 171/434 [00:03<00:04, 55.50it/s]Loading weights:  41%|████      | 177/434 [00:03<00:05, 50.61it/s]Loading weights:  42%|████▏     | 184/434 [00:04<00:05, 49.13it/s]Loading weights:  44%|████▍     | 193/434 [00:04<00:04, 57.87it/s]Loading weights:  46%|████▌     | 200/434 [00:04<00:04, 48.02it/s]Loading weights:  48%|████▊     | 207/434 [00:04<00:04, 52.34it/s]Loading weights:  49%|████▉     | 213/434 [00:04<00:04, 47.64it/s]Loading weights:  51%|█████     | 220/434 [00:04<00:04, 46.56it/s]Loading weights:  52%|█████▏    | 227/434 [00:04<00:04, 51.63it/s]Loading weights:  54%|█████▎    | 233/434 [00:05<00:04, 43.40it/s]Loading weights:  56%|█████▌    | 244/434 [00:05<00:03, 51.59it/s]Loading weights:  59%|█████▉    | 255/434 [00:05<00:03, 55.88it/s]Loading weights:  60%|██████    | 261/434 [00:05<00:03, 52.14it/s]Loading weights:  62%|██████▏   | 268/434 [00:05<00:03, 50.15it/s]Loading weights:  64%|██████▍   | 279/434 [00:05<00:02, 55.44it/s]Loading weights:  66%|██████▌   | 285/434 [00:05<00:02, 51.36it/s]Loading weights:  67%|██████▋   | 292/434 [00:06<00:02, 50.37it/s]Loading weights:  70%|██████▉   | 303/434 [00:06<00:02, 55.20it/s]Loading weights:  71%|███████   | 309/434 [00:06<00:02, 50.77it/s]Loading weights:  73%|███████▎  | 316/434 [00:06<00:02, 49.07it/s]Loading weights:  75%|███████▌  | 327/434 [00:06<00:01, 54.01it/s]Loading weights:  77%|███████▋  | 333/434 [00:06<00:02, 50.31it/s]Loading weights:  78%|███████▊  | 340/434 [00:07<00:01, 49.28it/s]Loading weights:  80%|████████  | 349/434 [00:07<00:01, 58.00it/s]Loading weights:  82%|████████▏ | 356/434 [00:07<00:01, 48.06it/s]Loading weights:  84%|████████▎ | 363/434 [00:07<00:01, 52.66it/s]Loading weights:  85%|████████▌ | 369/434 [00:07<00:01, 45.69it/s]Loading weights:  86%|████████▋ | 375/434 [00:07<00:01, 47.07it/s]Loading weights:  88%|████████▊ | 381/434 [00:07<00:01, 45.01it/s]Loading weights:  89%|████████▉ | 388/434 [00:08<00:01, 45.65it/s]Loading weights:  91%|█████████ | 395/434 [00:08<00:00, 50.96it/s]Loading weights:  92%|█████████▏| 401/434 [00:08<00:00, 42.32it/s]Loading weights:  95%|█████████▍| 412/434 [00:08<00:00, 48.18it/s]Loading weights:  96%|█████████▋| 418/434 [00:08<00:00, 48.76it/s]Loading weights:  98%|█████████▊| 424/434 [00:08<00:00, 44.43it/s]Loading weights: 100%|██████████| 434/434 [00:08<00:00, 48.56it/s]
+v1_basic (full retrieval) q01 1.0 1.0 30.9
+v1_basic (full retrieval) q02 1.0 1.0 4.5
+v1_basic (full retrieval) q03 1.0 1.0 5.1
+v1_basic (full retrieval) q04 1.0 1.0 5.0
+v1_basic (full retrieval) q05 1.0 1.0 7.3
+v1_basic (full retrieval) q06 1.0 1.0 3.7
+v1_basic (full retrieval) q07 1.0 1.0 5.1
+v1_basic (full retrieval) q08 1.0 1.0 6.9
+v1_basic (full retrieval) q09 1.0 1.0 6.2
+v1_basic (full retrieval) q10 1.0 1.0 5.0
+v1_basic (full retrieval) q11 1.0 1.0 10.8
+v1_basic (full retrieval) q12 1.0 1.0 4.9
+v1_basic (full retrieval) q13 1.0 1.0 5.9
+v1_basic (full retrieval) q14 1.0 1.0 3.5
+v1_basic (full retrieval) q15 0.0 1.0 5.5
+v1_basic (full retrieval) q16 1.0 1.0 5.0
+v1_basic (full retrieval) q17 0.0 1.0 6.7
+v1_basic (full retrieval) q18 1.0 1.0 11.8
+v1_basic (full retrieval) q19 0.0 1.0 6.7
+v1_basic (full retrieval) q20 0.0 1.0 21.5
+v1_basic (full retrieval) q21 0.0 0.0 2.9
+v1_basic (full retrieval) q22 0.5 1.0 14.6
+v1_basic (full retrieval) q23 1.0 1.0 10.5
+v1_basic (full retrieval) q24 0.0 1.0 15.6
+v1_basic (full retrieval) q25 None 1.0 2.2
+v1_basic (full retrieval) q26 None 1.0 2.8
+v2_grounded (full retrieval) q01 1.0 1.0 7.3
+v2_grounded (full retrieval) q02 1.0 1.0 7.4
+v2_grounded (full retrieval) q03 1.0 1.0 6.5
+v2_grounded (full retrieval) q04 1.0 1.0 9.3
+v2_grounded (full retrieval) q05 1.0 1.0 10.8
+v2_grounded (full retrieval) q06 1.0 1.0 6.7
+v2_grounded (full retrieval) q07 1.0 1.0 10.4
+v2_grounded (full retrieval) q08 1.0 1.0 13.1
+v2_grounded (full retrieval) q09 0.0 1.0 6.2
+v2_grounded (full retrieval) q10 1.0 1.0 7.3
+v2_grounded (full retrieval) q11 1.0 1.0 6.2
+v2_grounded (full retrieval) q12 1.0 1.0 9.9
+v2_grounded (full retrieval) q13 0.0 1.0 10.0
+v2_grounded (full retrieval) q14 1.0 1.0 8.8
+v2_grounded (full retrieval) q15 1.0 1.0 7.8
+v2_grounded (full retrieval) q16 1.0 1.0 14.9
+v2_grounded (full retrieval) q17 0.0 1.0 16.6
+v2_grounded (full retrieval) q18 1.0 1.0 9.3
+v2_grounded (full retrieval) q19 1.0 1.0 5.4
+v2_grounded (full retrieval) q20 1.0 1.0 9.9
+v2_grounded (full retrieval) q21 0.0 0.0 2.2
+v2_grounded (full retrieval) q22 1.0 1.0 19.8
+v2_grounded (full retrieval) q23 1.0 1.0 7.0
+v2_grounded (full retrieval) q24 1.0 1.0 8.5
+v2_grounded (full retrieval) q25 None 1.0 2.4
+v2_grounded (full retrieval) q26 None 1.0 2.8
+
+== 4_prompts ==
+                      config  n  keyword_recall  has_citation  cited_bullets  citation_page_precision  refusal_correct  uses_db  uses_api  words  latency_s
+   v1_basic (full retrieval) 26           0.729         0.000            0.0                      NaN            0.962      0.0       0.0 53.500      8.097
+v2_grounded (full retrieval) 26           0.833         0.885            1.0                    0.726            0.962      1.0       1.0 47.423      8.710
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q01 1.0 1.0 5.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q02 1.0 1.0 2.9
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q03 1.0 1.0 4.2
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q04 1.0 1.0 7.5
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q05 1.0 1.0 4.7
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q06 1.0 1.0 1.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q07 0.0 1.0 3.5
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q08 1.0 1.0 8.4
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q09 1.0 1.0 10.4
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q10 1.0 1.0 8.1
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q11 1.0 1.0 7.7
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q12 0.0 1.0 6.3
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q13 1.0 1.0 7.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q14 0.0 1.0 4.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q15 1.0 1.0 7.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q16 0.0 1.0 10.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q17 1.0 1.0 4.3
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q18 0.3333333333333333 1.0 6.4
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q19 1.0 1.0 2.1
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q20 1.0 1.0 3.1
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q21 1.0 1.0 3.2
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q22 0.5 1.0 11.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q23 1.0 1.0 9.2
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q24 1.0 1.0 11.5
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q25 None 0.0 1.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q26 None 1.0 2.8
+final system (all techniques) + v2 q01 1.0 1.0 6.7
+final system (all techniques) + v2 q02 1.0 1.0 6.8
+final system (all techniques) + v2 q03 1.0 1.0 6.0
+final system (all techniques) + v2 q04 1.0 1.0 8.6
+final system (all techniques) + v2 q05 1.0 1.0 10.1
+final system (all techniques) + v2 q06 1.0 1.0 5.5
+final system (all techniques) + v2 q07 1.0 1.0 9.5
+final system (all techniques) + v2 q08 1.0 1.0 12.1
+final system (all techniques) + v2 q09 0.0 1.0 6.9
+final system (all techniques) + v2 q10 1.0 1.0 7.2
+final system (all techniques) + v2 q11 1.0 1.0 5.8
+final system (all techniques) + v2 q12 1.0 1.0 10.1
+final system (all techniques) + v2 q13 0.0 1.0 9.5
+final system (all techniques) + v2 q14 1.0 1.0 8.4
+final system (all techniques) + v2 q15 1.0 1.0 7.3
+final system (all techniques) + v2 q16 1.0 1.0 14.7
+final system (all techniques) + v2 q17 0.0 1.0 16.9
+final system (all techniques) + v2 q18 1.0 1.0 10.4
+final system (all techniques) + v2 q19 1.0 1.0 5.0
+final system (all techniques) + v2 q20 1.0 1.0 10.1
+final system (all techniques) + v2 q21 0.0 0.0 2.7
+final system (all techniques) + v2 q22 1.0 1.0 21.0
+final system (all techniques) + v2 q23 1.0 1.0 6.9
+final system (all techniques) + v2 q24 1.0 1.0 8.6
+final system (all techniques) + v2 q25 None 1.0 2.2
+final system (all techniques) + v2 q26 None 1.0 2.9
+
+== 5_end_to_end ==
+                                             config  n  keyword_recall  has_citation  cited_bullets  citation_page_precision  refusal_correct  uses_db  uses_api  words  latency_s
+baseline RAG (dense, no rewrite/rerank/filter) + v2 26           0.785         1.000            1.0                    0.710            0.962      0.0       1.0 42.923      6.001
+                 final system (all techniques) + v2 26           0.833         0.885            1.0                    0.726            0.962      1.0       1.0 47.423      8.536

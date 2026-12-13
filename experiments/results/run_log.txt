@@ -1,0 +1,155 @@
+W1213 15:11:21.505000 36704 .venv\Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:01<07:53,  1.09s/it]Loading weights:   1%|          | 3/434 [00:01<02:19,  3.09it/s]Loading weights:   1%|          | 5/434 [00:01<01:20,  5.34it/s]Loading weights:   4%|▎         | 16/434 [00:01<00:19, 20.94it/s]Loading weights:   6%|▌         | 27/434 [00:01<00:11, 34.21it/s]Loading weights:   8%|▊         | 33/434 [00:01<00:10, 37.14it/s]Loading weights:   9%|▉         | 40/434 [00:01<00:09, 41.27it/s]Loading weights:  12%|█▏        | 51/434 [00:01<00:07, 52.70it/s]Loading weights:  13%|█▎        | 58/434 [00:02<00:06, 54.54it/s]Loading weights:  15%|█▍        | 65/434 [00:02<00:07, 51.94it/s]Loading weights:  18%|█▊        | 76/434 [00:02<00:05, 61.91it/s]Loading weights:  20%|██        | 87/434 [00:02<00:05, 65.73it/s]Loading weights:  22%|██▏       | 94/434 [00:02<00:05, 59.28it/s]Loading weights:  23%|██▎       | 101/434 [00:02<00:07, 47.20it/s]Loading weights:  26%|██▌       | 111/434 [00:03<00:05, 57.25it/s]Loading weights:  27%|██▋       | 118/434 [00:03<00:05, 55.07it/s]Loading weights:  29%|██▉       | 125/434 [00:03<00:06, 49.57it/s]Loading weights:  31%|███▏      | 136/434 [00:03<00:05, 56.25it/s]Loading weights:  34%|███▍      | 147/434 [00:03<00:04, 59.32it/s]Loading weights:  35%|███▌      | 154/434 [00:03<00:05, 55.57it/s]Loading weights:  37%|███▋      | 160/434 [00:03<00:05, 50.05it/s]Loading weights:  39%|███▉      | 171/434 [00:04<00:04, 56.85it/s]Loading weights:  41%|████      | 177/434 [00:04<00:04, 52.94it/s]Loading weights:  42%|████▏     | 184/434 [00:04<00:04, 51.29it/s]Loading weights:  45%|████▍     | 195/434 [00:04<00:04, 56.31it/s]Loading weights:  46%|████▋     | 201/434 [00:04<00:04, 48.99it/s]Loading weights:  48%|████▊     | 207/434 [00:04<00:04, 49.17it/s]Loading weights:  49%|████▉     | 212/434 [00:05<00:04, 44.87it/s]Loading weights:  50%|█████     | 219/434 [00:05<00:04, 50.02it/s]Loading weights:  52%|█████▏    | 225/434 [00:05<00:04, 45.91it/s]Loading weights:  53%|█████▎    | 232/434 [00:05<00:04, 45.88it/s]Loading weights:  56%|█████▌    | 241/434 [00:05<00:03, 55.61it/s]Loading weights:  57%|█████▋    | 247/434 [00:05<00:04, 44.11it/s]Loading weights:  59%|█████▉    | 255/434 [00:05<00:03, 51.22it/s]Loading weights:  60%|██████    | 261/434 [00:06<00:03, 46.06it/s]Loading weights:  62%|██████▏   | 267/434 [00:06<00:03, 48.28it/s]Loading weights:  63%|██████▎   | 273/434 [00:06<00:03, 43.91it/s]Loading weights:  65%|██████▍   | 280/434 [00:06<00:03, 42.20it/s]Loading weights:  66%|██████▌   | 287/434 [00:06<00:03, 47.47it/s]Loading weights:  68%|██████▊   | 293/434 [00:06<00:04, 35.13it/s]Loading weights:  70%|██████▉   | 303/434 [00:07<00:03, 43.57it/s]Loading weights:  71%|███████   | 308/434 [00:07<00:03, 37.35it/s]Loading weights:  73%|███████▎  | 315/434 [00:07<00:02, 40.33it/s]Loading weights:  74%|███████▎  | 320/434 [00:07<00:03, 36.44it/s]Loading weights:  75%|███████▌  | 327/434 [00:07<00:02, 40.58it/s]Loading weights:  76%|███████▋  | 332/434 [00:07<00:02, 36.12it/s]Loading weights:  78%|███████▊  | 339/434 [00:08<00:02, 39.63it/s]Loading weights:  79%|███████▉  | 344/434 [00:08<00:02, 35.05it/s]Loading weights:  81%|████████  | 351/434 [00:08<00:02, 39.21it/s]Loading weights:  82%|████████▏ | 356/434 [00:08<00:02, 35.47it/s]Loading weights:  84%|████████▎ | 363/434 [00:08<00:01, 40.18it/s]Loading weights:  85%|████████▍ | 368/434 [00:08<00:01, 36.69it/s]Loading weights:  86%|████████▋ | 375/434 [00:08<00:01, 40.93it/s]Loading weights:  88%|████████▊ | 380/434 [00:09<00:01, 35.85it/s]Loading weights:  89%|████████▉ | 387/434 [00:09<00:01, 39.97it/s]Loading weights:  90%|█████████ | 392/434 [00:09<00:01, 34.79it/s]Loading weights:  92%|█████████▏| 399/434 [00:09<00:00, 38.78it/s]Loading weights:  93%|█████████▎| 404/434 [00:09<00:00, 34.73it/s]Loading weights:  95%|█████████▍| 411/434 [00:09<00:00, 39.84it/s]Loading weights:  96%|█████████▌| 416/434 [00:10<00:00, 35.57it/s]Loading weights:  97%|█████████▋| 423/434 [00:10<00:00, 41.05it/s]Loading weights:  99%|█████████▊| 428/434 [00:10<00:00, 33.79it/s]Loading weights: 100%|██████████| 434/434 [00:10<00:00, 41.36it/s]
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]Loading weights: 100%|██████████| 258/258 [00:00<00:00, 25871.58it/s]
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2081.03it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-reranker-base: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-reranker-base'.
+
+== 1_chunking ==
+strategy  n  hit@1  hit@3  hit@5  p@3  mrr@10  mrr@10 (en)  mrr@10 (tr)
+   fixed 23  0.435  0.652  0.739 0.29   0.577        0.683        0.073
+ section 23  0.522  0.739  0.783 0.29   0.638        0.766        0.031
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 23/201 [00:00<00:00, 229.70it/s]Loading weights:  23%|██▎       | 46/201 [00:00<00:00, 191.37it/s]Loading weights:  39%|███▉      | 78/201 [00:00<00:00, 238.17it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 538.83it/s]
+
+== 2_reranking ==
+                           stage  n  hit@1  hit@3  hit@5   p@3  mrr@10  rerank_s  mrr@10 (en)  mrr@10 (tr)
+      before rerank (hybrid RRF) 23  0.609  0.870  0.913 0.333   0.736       NaN        0.781        0.521
+after rerank (bge-reranker-base) 23  0.870  0.957  0.957 0.377   0.899     0.521        0.912        0.833
+
+== 3_advanced_rag ==
+                                 config  n  hit@1  hit@3  hit@5   p@3  mrr@10  latency_s  mrr@10 (en)  mrr@10 (tr)
+                A dense only (baseline) 23  0.522  0.739  0.783 0.290   0.638      0.013        0.766        0.031
+                        B + hybrid BM25 23  0.565  0.739  0.739 0.275   0.663      0.014        0.796        0.031
+                    C + query rewriting 23  0.652  0.870  0.957 0.333   0.767      0.055        0.793        0.646
+                 D + rewriting + hybrid 23  0.609  0.870  0.913 0.333   0.736      0.059        0.781        0.521
+E + rewriting + hybrid + rerank (final) 23  0.870  0.957  0.957 0.377   0.899      0.373        0.912        0.833
+v1_basic (full retrieval) q01 1.0 1.0 5.2
+v1_basic (full retrieval) q02 1.0 1.0 5.6
+v1_basic (full retrieval) q03 1.0 1.0 5.9
+v1_basic (full retrieval) q04 1.0 1.0 6.7
+v1_basic (full retrieval) q05 1.0 1.0 9.4
+v1_basic (full retrieval) q06 1.0 1.0 5.3
+v1_basic (full retrieval) q07 1.0 1.0 7.1
+v1_basic (full retrieval) q08 1.0 1.0 9.5
+v1_basic (full retrieval) q09 1.0 1.0 8.6
+v1_basic (full retrieval) q10 1.0 1.0 6.0
+v1_basic (full retrieval) q11 1.0 1.0 13.1
+v1_basic (full retrieval) q12 1.0 1.0 6.5
+v1_basic (full retrieval) q13 0.0 1.0 9.4
+v1_basic (full retrieval) q14 1.0 1.0 10.0
+v1_basic (full retrieval) q15 0.0 1.0 8.9
+v1_basic (full retrieval) q16 1.0 1.0 13.9
+v1_basic (full retrieval) q17 0.0 1.0 7.5
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v1_basic (full retrieval) q18 0.6666666666666666 1.0 18.1
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v1_basic (full retrieval) q19 0.0 1.0 8.3
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v1_basic (full retrieval) q20 0.0 1.0 28.1
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v1_basic (full retrieval) q21 1.0 1.0 7.3
+v1_basic (full retrieval) q22 1.0 1.0 16.7
+v1_basic (full retrieval) q23 1.0 1.0 12.4
+v1_basic (full retrieval) q24 0.0 1.0 28.6
+v1_basic (full retrieval) q25 None 1.0 1.4
+v1_basic (full retrieval) q26 None 1.0 3.8
+v2_grounded (full retrieval) q01 1.0 1.0 8.6
+v2_grounded (full retrieval) q02 1.0 1.0 8.9
+v2_grounded (full retrieval) q03 1.0 1.0 6.5
+v2_grounded (full retrieval) q04 1.0 1.0 8.1
+v2_grounded (full retrieval) q05 1.0 1.0 9.6
+v2_grounded (full retrieval) q06 1.0 1.0 6.1
+v2_grounded (full retrieval) q07 1.0 1.0 9.4
+v2_grounded (full retrieval) q08 1.0 1.0 12.3
+v2_grounded (full retrieval) q09 1.0 1.0 7.6
+v2_grounded (full retrieval) q10 1.0 1.0 6.2
+v2_grounded (full retrieval) q11 1.0 1.0 5.6
+v2_grounded (full retrieval) q12 1.0 1.0 8.6
+v2_grounded (full retrieval) q13 0.0 1.0 10.6
+v2_grounded (full retrieval) q14 1.0 1.0 9.4
+v2_grounded (full retrieval) q15 1.0 1.0 8.0
+v2_grounded (full retrieval) q16 1.0 1.0 13.8
+v2_grounded (full retrieval) q17 1.0 1.0 15.3
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v2_grounded (full retrieval) q18 0.0 1.0 7.4
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v2_grounded (full retrieval) q19 1.0 1.0 4.8
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v2_grounded (full retrieval) q20 1.0 1.0 7.6
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+v2_grounded (full retrieval) q21 1.0 1.0 6.8
+v2_grounded (full retrieval) q22 0.5 1.0 12.6
+v2_grounded (full retrieval) q23 1.0 1.0 7.0
+v2_grounded (full retrieval) q24 0.0 1.0 11.6
+v2_grounded (full retrieval) q25 None 1.0 1.6
+v2_grounded (full retrieval) q26 None 1.0 3.9
+
+== 4_prompts ==
+                      config  n  keyword_recall  has_citation  cited_bullets  citation_page_precision  refusal_correct  uses_db  uses_api  words  latency_s
+   v1_basic (full retrieval) 26           0.736         0.000            0.0                      NaN              1.0      0.0       0.0 64.423     10.110
+v2_grounded (full retrieval) 26           0.854         0.923            1.0                    0.709              1.0      1.0       0.0 45.192      8.378
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q01 1.0 1.0 5.7
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q02 1.0 1.0 2.3
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q03 1.0 1.0 3.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q04 1.0 1.0 7.5
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q05 1.0 1.0 4.4
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q06 1.0 1.0 2.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q07 0.0 1.0 3.4
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q08 1.0 1.0 8.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q09 1.0 1.0 10.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q10 1.0 1.0 6.9
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q11 1.0 1.0 6.1
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q12 0.0 1.0 5.2
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q13 1.0 1.0 6.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q14 0.0 1.0 4.5
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q15 1.0 1.0 6.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q16 0.0 1.0 9.2
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q17 1.0 1.0 4.1
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q18 0.3333333333333333 1.0 5.9
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q19 1.0 1.0 2.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q20 1.0 1.0 2.8
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q21 1.0 1.0 2.9
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q22 0.5 1.0 10.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q23 1.0 1.0 7.7
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q24 1.0 1.0 11.0
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q25 None 0.0 1.6
+baseline RAG (dense, no rewrite/rerank/filter) + v2 q26 None 1.0 3.1
+final system (all techniques) + v2 q01 1.0 1.0 8.4
+final system (all techniques) + v2 q02 1.0 1.0 8.1
+final system (all techniques) + v2 q03 1.0 1.0 7.0
+final system (all techniques) + v2 q04 1.0 1.0 9.7
+final system (all techniques) + v2 q05 1.0 1.0 10.7
+final system (all techniques) + v2 q06 1.0 1.0 7.4
+final system (all techniques) + v2 q07 1.0 1.0 9.4
+final system (all techniques) + v2 q08 1.0 1.0 12.6
+final system (all techniques) + v2 q09 1.0 1.0 7.7
+final system (all techniques) + v2 q10 1.0 1.0 6.3
+final system (all techniques) + v2 q11 1.0 1.0 5.8
+final system (all techniques) + v2 q12 1.0 1.0 9.4
+final system (all techniques) + v2 q13 0.0 1.0 10.8
+final system (all techniques) + v2 q14 1.0 1.0 9.7
+final system (all techniques) + v2 q15 1.0 1.0 9.2
+final system (all techniques) + v2 q16 1.0 1.0 13.5
+final system (all techniques) + v2 q17 1.0 1.0 16.1
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+final system (all techniques) + v2 q18 0.0 1.0 8.4
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+final system (all techniques) + v2 q19 1.0 1.0 5.0
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+final system (all techniques) + v2 q20 1.0 1.0 7.6
+[transformers] Both `max_new_tokens` (=128) and `max_length`(=512) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+final system (all techniques) + v2 q21 1.0 1.0 6.6
+final system (all techniques) + v2 q22 0.5 1.0 12.4
+final system (all techniques) + v2 q23 1.0 1.0 7.1
+final system (all techniques) + v2 q24 0.0 1.0 12.1
+final system (all techniques) + v2 q25 None 1.0 1.4
+final system (all techniques) + v2 q26 None 1.0 3.8
+
+== 5_end_to_end ==
+                                             config  n  keyword_recall  has_citation  cited_bullets  citation_page_precision  refusal_correct  uses_db  uses_api  words  latency_s
+baseline RAG (dense, no rewrite/rerank/filter) + v2 26           0.785         1.000            1.0                    0.710            0.962      0.0       1.0 42.923      5.567
+                 final system (all techniques) + v2 26           0.854         0.923            1.0                    0.709            1.000      1.0       0.0 45.192      8.713

@@ -1,0 +1,46 @@
+{"stage": "before rerank (hybrid RRF)", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q01", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 3.947}
+{"stage": "before rerank (hybrid RRF)", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q02", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.112}
+{"stage": "before rerank (hybrid RRF)", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5}
+{"stage": "after rerank (bge-reranker-base)", "id": "q03", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.086}
+{"stage": "before rerank (hybrid RRF)", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q04", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.088}
+{"stage": "before rerank (hybrid RRF)", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333}
+{"stage": "after rerank (bge-reranker-base)", "id": "q05", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.082}
+{"stage": "before rerank (hybrid RRF)", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q06", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "rerank_s": 0.082}
+{"stage": "before rerank (hybrid RRF)", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q07", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.079}
+{"stage": "before rerank (hybrid RRF)", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q08", "lang": "en", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "rerank_s": 0.079}
+{"stage": "before rerank (hybrid RRF)", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q09", "lang": "en", "difficulty": "easy", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.076}
+{"stage": "before rerank (hybrid RRF)", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q10", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.083}
+{"stage": "before rerank (hybrid RRF)", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q11", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.078}
+{"stage": "before rerank (hybrid RRF)", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q12", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.073}
+{"stage": "before rerank (hybrid RRF)", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.5}
+{"stage": "after rerank (bge-reranker-base)", "id": "q13", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333, "rerank_s": 0.083}
+{"stage": "before rerank (hybrid RRF)", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q14", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.6666666666666666, "mrr@10": 1.0, "rerank_s": 0.086}
+{"stage": "before rerank (hybrid RRF)", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q15", "lang": "en", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.091}
+{"stage": "before rerank (hybrid RRF)", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q16", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "rerank_s": 0.067}
+{"stage": "before rerank (hybrid RRF)", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q17", "lang": "en", "difficulty": "hard", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.099}
+{"stage": "before rerank (hybrid RRF)", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333}
+{"stage": "after rerank (bge-reranker-base)", "id": "q18", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 1.0, "mrr@10": 1.0, "rerank_s": 0.095}
+{"stage": "before rerank (hybrid RRF)", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 0.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 0.3333333333333333}
+{"stage": "after rerank (bge-reranker-base)", "id": "q19", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.09}
+{"stage": "before rerank (hybrid RRF)", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q20", "lang": "tr", "difficulty": "medium", "hit@1": 1.0, "hit@3": 1.0, "hit@5": 1.0, "p@3": 0.3333333333333333, "mrr@10": 1.0, "rerank_s": 0.079}
+{"stage": "before rerank (hybrid RRF)", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25}
+{"stage": "after rerank (bge-reranker-base)", "id": "q21", "lang": "tr", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "rerank_s": 0.067}
+{"stage": "before rerank (hybrid RRF)", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0}
+{"stage": "after rerank (bge-reranker-base)", "id": "q22", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.0, "rerank_s": 0.088}
+{"stage": "before rerank (hybrid RRF)", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 0.0, "p@3": 0.0, "mrr@10": 0.14285714285714285}
+{"stage": "after rerank (bge-reranker-base)", "id": "q24", "lang": "en", "difficulty": "hard", "hit@1": 0.0, "hit@3": 0.0, "hit@5": 1.0, "p@3": 0.0, "mrr@10": 0.25, "rerank_s": 0.099}

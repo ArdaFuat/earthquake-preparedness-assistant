@@ -1,0 +1,22 @@
+# Python 3.11-3.13. Install PyTorch with CUDA first (see README), then: pip install -r requirements.txt
+torch==2.14.1
+transformers==5.27.1
+peft==0.22.0
+trl==1.20.0
+bitsandbytes==0.51.0
+accelerate==1.16.0
+datasets==5.2.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+pypdf==7.3.1
+sentencepiece==0.2.3
+sacremoses==0.2.0
+streamlit==1.68.0
+pydeck==0.9.4
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+requests==2.34.2
+nbconvert
+ipykernel
